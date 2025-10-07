@@ -1,0 +1,56 @@
+html,
+body {
+	box-sizing: border-box;
+	min-height: 100vh;
+  overflow: hidden;
+	background: linear-gradient(
+			142deg,
+			rgb(254, 97, 150) 0%,
+			rgb(30, 164, 157) 6%,
+			rgb(203, 230, 91) 26%,
+			rgb(30, 164, 157) 33%,
+			rgb(254, 97, 150) 40%
+		),
+		linear-gradient(
+			221deg,
+			rgb(254, 97, 150) 0%,
+			rgb(30, 164, 157) 6%,
+			rgb(203, 230, 91) 20%,
+			rgb(30, 164, 157) 37%,
+			rgb(255, 44, 105) 38%
+		),
+		radial-gradient(
+			100% 100% at 42% 26%,
+			rgb(203, 230, 91) 0%,
+			rgb(255, 44, 105) 100%
+		),
+		radial-gradient(
+			100% 100% at 9% 47%,
+			rgb(218, 218, 216) 0%,
+			rgb(30, 164, 157) 100%
+		),
+		linear-gradient(
+			203deg,
+			rgb(218, 218, 216) 0%,
+			rgb(254, 97, 150) 30%,
+			rgb(30, 164, 157) 61%
+		),
+		radial-gradient(
+			100% 100% at 65% 70%,
+			rgb(218, 218, 216) 0%,
+			rgb(218, 218, 216) 100%
+		),
+		linear-gradient(224deg, rgb(30, 164, 157) 0%, rgb(30, 164, 157) 41%),
+		radial-gradient(
+			100% 100% at 15% 78%,
+			rgb(254, 97, 150) 0%,
+			rgb(255, 44, 105) 100%
+		),
+		linear-gradient(212deg, rgb(203, 230, 91) 0%, rgb(203, 230, 91) 23%),
+		radial-gradient(
+			100% 100% at 51% 63%,
+			rgb(255, 44, 105) 0%,
+			rgb(203, 230, 91) 100%
+		);
+	background-blend-mode: difference;
+}
